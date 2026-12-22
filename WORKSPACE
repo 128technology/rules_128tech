@@ -42,14 +42,3 @@ register_toolchains(
     "//private/toolchains:linux_x86_64_python_toolchain",
     "//private/toolchains:osx_python_toolchain",
 )
-
-http_archive(
-    name = "io_bazel_skydoc",
-    sha256 = "6d07d18c15abb0f6d393adbd6075cd661a2219faab56a9517741f0fc755f6f3c",
-    strip_prefix = "stardoc-0.4.0",
-    url = "https://github.com/bazelbuild/stardoc/archive/0.4.0.tar.gz",
-)
-
-load("@io_bazel_skydoc//:setup.bzl", "stardoc_repositories")
-
-stardoc_repositories()
