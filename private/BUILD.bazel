@@ -3,7 +3,7 @@ load("@bazel_skylib//:bzl_library.bzl", "bzl_library")
 config_setting(
     name = "optimize",
     values = {"compilation_mode": "opt"},
-    visibility = ["//:__subpackages__"],
+    visibility = ["//visibility:public"],
 )
 
 config_setting(
