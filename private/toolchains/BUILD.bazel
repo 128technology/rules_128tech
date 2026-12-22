@@ -31,12 +31,12 @@ py_runtime_pair(
 toolchain(
     name = "linux_x86_64_python_toolchain",
     exec_compatible_with = [
-        "@bazel_tools//platforms:linux",
-        "@bazel_tools//platforms:x86_64",
+        "@platforms//os:linux",
+        "@platforms//cpu:x86_64",
     ],
     target_compatible_with = [
-        "@bazel_tools//platforms:linux",
-        "@bazel_tools//platforms:x86_64",
+        "@platforms//os:linux",
+        "@platforms//cpu:x86_64",
     ],
     toolchain = ":linux_x86_64_runtimes",
     toolchain_type = "@bazel_tools//tools/python:toolchain_type",
@@ -63,10 +63,10 @@ py_runtime_pair(
 toolchain(
     name = "osx_python_toolchain",
     exec_compatible_with = [
-        "@bazel_tools//platforms:osx",
+        "@platforms//os:osx",
     ],
     target_compatible_with = [
-        "@bazel_tools//platforms:osx",
+        "@platforms//os:osx",
     ],
     toolchain = ":osx_runtimes",
     toolchain_type = "@bazel_tools//tools/python:toolchain_type",

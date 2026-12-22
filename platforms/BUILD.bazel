@@ -6,7 +6,7 @@ package(default_visibility = ["//visibility:public"])
 [
     config_setting(
         name = platform,
-        constraint_values = ["@bazel_tools//platforms:%s" % platform],
+        constraint_values = ["@platforms//os:%s" % platform],
     )
     for platform in PLATFORMS
 ]
